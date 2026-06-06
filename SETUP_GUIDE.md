@@ -46,6 +46,9 @@ git checkout -b feature/backend-setup
 cd functions
 
 # Configura .env (copia de .env.example)
+# Windows (PowerShell):
+Copy-Item -Path .env.example -Destination .env
+# Unix / macOS:
 cp .env.example .env
 # Edita .env con tus credenciales de Azure
 

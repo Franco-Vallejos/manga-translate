@@ -47,23 +47,14 @@ jobs:
           node-version: ${{ matrix.node-version }}
           cache: 'npm'
 
-      - name: Install dependencies (Frontend)
-        run: cd frontend && npm install
+      - name: Install dependencies (monorepo)
+        run: npm run setup
 
-      - name: Install dependencies (Functions)
-        run: cd functions && npm install
+      - name: Run tests (all)
+        run: npm run test:all
 
-      - name: Run frontend tests
-        run: cd frontend && npm run test
-
-      - name: Run backend tests
-        run: cd functions && npm run test
-
-      - name: Build frontend
-        run: cd frontend && npm run build
-
-      - name: Build functions
-        run: cd functions && npm run build
+      - name: Build all
+        run: npm run build:all
 
   lint:
     runs-on: ubuntu-latest
@@ -75,8 +66,8 @@ jobs:
         with:
           node-version: 20.x
 
-      - name: Install dependencies
-        run: npm install && cd frontend && npm install && cd ../functions && npm install
+      - name: Install dependencies (monorepo)
+        run: npm run setup
 
       - name: Lint frontend
         run: cd frontend && npm run lint 2>/dev/null || echo "No linter configured"

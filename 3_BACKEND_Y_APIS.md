@@ -16,11 +16,15 @@ Implementar Netlify Functions (Node.js Serverless) que orquesten el pipeline IA 
 
 ```bash
 cd functions
-npm init -y
-npm install typescript @types/node
-npm install -D ts-node jest @types/jest ts-jest
-npm install dotenv
-npm install node-fetch@2 (o fetch builtin en Node 18+)
+# Proyecto ya inicializado en el repo: instalar dependencias
+npm install
+# Copiar .env desde la plantilla
+# Windows (PowerShell):
+Copy-Item -Path .env.example -Destination .env
+# Unix / macOS:
+cp .env.example .env
+# Iniciar modo desarrollo (Netlify dev)
+npm run dev
 ```
 
 **Archivos:**

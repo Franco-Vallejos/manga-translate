@@ -68,18 +68,20 @@ Branch name pattern: main
 git clone <repo>
 cd tp-integrador-ia
 
-# Frontend
-cd frontend
-npm create vite@latest . -- --template vue-ts
-npm install
-npm run dev  # Puerto 5173
+# Instalar dependencias en todo el monorepo
+npm run setup
 
-# Backend (en otra terminal)
-cd functions
-npm init -y
-npm install typescript @types/node
-npm install -D ts-node jest @types/jest ts-jest
-npm run dev  # .netlify dev
+# Iniciar modo desarrollo (frontend + functions)
+npm run dev
+
+# Alternativamente, iniciar cada parte por separado:
+# Frontend (http://localhost:5173)
+cd frontend
+npm run dev
+
+# Backend (Netlify dev, http://localhost:8888)
+cd ../functions
+npm run dev
 ```
 
 ### 7️⃣ Verificar setup
@@ -106,7 +108,7 @@ npm run dev
 git checkout -b feature/frontend-setup
 # ... hacer cambios en T2.1
 git add frontend/
-git commit -m "feat: setup Vite + TailwindCSS + PWA"
+git commit -m "feat: frontend: setup and initial components"
 git push origin feature/frontend-setup
 # Abrir PR en GitHub
 ```
@@ -116,7 +118,7 @@ git push origin feature/frontend-setup
 git checkout -b feature/backend-setup
 # ... hacer cambios en T3.1
 git add functions/
-git commit -m "feat: setup TypeScript + Jest"
+git commit -m "feat: backend: setup functions and tests"
 git push origin feature/backend-setup
 # Abrir PR en GitHub
 ```

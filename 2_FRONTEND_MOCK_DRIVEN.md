@@ -15,11 +15,13 @@ Implementar interfaz móvil PWA que cargue imágenes/PDFs, renderice cuadros de 
 
 ```bash
 cd frontend
-npm create vite@latest . -- --template vue-ts
-npm install tailwindcss postcss autoprefixer
-npm install -D vitest @vitest/ui
-npx tailwindcss init -p
+# Proyecto ya inicializado en el repositorio: instalar dependencias
 npm install
+# Iniciar modo desarrollo
+npm run dev  # http://localhost:5173
+
+# Tests
+npm run test
 ```
 
 **Archivos a modificar/crear:**

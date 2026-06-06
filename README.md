@@ -55,12 +55,10 @@ Cada archivo especifica tareas técnicas auto-contenidas:
 git clone https://github.com/CoffeeBreak03/tp-integrador-ia.git
 cd tp-integrador-ia
 
-# Setup
-npm install
-cd frontend && npm install && cd ..
-cd functions && npm install && cd ..
+# Setup (instala dependencias en frontend + functions)
+npm run setup
 
-# Desarrollo
+# Desarrollo (inicia frontend + functions en paralelo)
 npm run dev
 
 # Testing

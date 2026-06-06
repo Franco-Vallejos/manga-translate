@@ -239,6 +239,19 @@ Frontend (Renderiza overlay)
 
 1. **Crear repositorio en GitHub** (Tarea T4.1)
 2. **Clonar y configurar ambiente local** (Cada miembro)
+
+```bash
+git clone <repo>
+cd tp-integrador-ia
+# Instalar dependencias en frontend y functions
+npm run setup
+# Iniciar modo desarrollo (frontend + functions)
+npm run dev
+# Alternativamente, iniciar cada parte por separado:
+# cd frontend && npm run dev
+# cd functions && npm run dev
+```
+
 3. **Dividir tareas por archivo .md** (Asignación por miembro)
 4. **Iniciar en paralelo desde día 1** (No hay dependencias iniciales)
 5. **Validar contrato en testing** (Requisito obligatorio)

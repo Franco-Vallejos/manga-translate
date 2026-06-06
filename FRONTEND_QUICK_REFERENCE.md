@@ -21,7 +21,7 @@ frontend/src/
 
 1. **Upload** → `ImageUploader` reads file as base64 with data URI
 2. **Detect** → `App.vue` watcher detects `imageData` change
-3. **Process** → Calls `processImage(base64)` from `api.ts`
+3. **Process** → Calls `processImage(imageBase64)` from `api.ts`
 4. **Send** → `api.ts` POSTs to `/.netlify/functions/process`
 5. **Receive** → Backend returns `TranslationContract[]`
 6. **Validate** → `validateContract()` checks response format
