@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "box": [245, 460, 500, 810],
+    "texto_original": "何それ寝てる間に生えたってこと...?",
+    "texto_traducido": "¿Qué es eso de que te crecieron mientras dormías...?"
+  },
+  {
+    "id": 2,
+    "box": [730, 235, 985, 540],
+    "texto_original": "知らないよ寝てたもん",
+    "texto_traducido": "¡No lo sé, estaba dormida!"
+  },
+  {
+    "id": 3,
+    "box": [725, 0, 915, 230],
+    "texto_original": "そらそうか",
+    "texto_traducido": "Y sí, tiene sentido."
+  }
+]
